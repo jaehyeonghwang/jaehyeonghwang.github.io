@@ -113,6 +113,39 @@
         background: #f1f3f4;
         color: #5f6368;
       }
+      .publication-item.publication-item-static {
+        cursor: default;
+      }
+      .publication-item.publication-item-static:hover {
+        border-color: var(--line);
+        box-shadow: none;
+      }
+      .publication-item-static .publication-title-row h3 {
+        white-space: normal;
+      }
+      .publication-item .authors sup {
+        font-size: 0.7em;
+        line-height: 0;
+      }
+      .equal-contribution {
+        margin-left: 4px;
+        color: #80868b;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .publication-accepted-chip {
+        display: inline-flex;
+        align-items: center;
+        margin-top: 3px;
+        padding: 3px 9px;
+        border: 1px solid #a8dab5;
+        border-radius: 999px;
+        background: #e6f4ea;
+        color: #137333;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.4;
+      }
       .patent-meta {
         display: flex;
         flex-wrap: wrap;
@@ -319,10 +352,10 @@
       }
       .publication-item:has(.publication-teaser) {
         position: relative;
-        grid-template-columns: 150px 1fr;
+        grid-template-columns: 136px 1fr;
       }
       .publication-item:has(.publication-teaser) .publication-teaser {
-        width: 150px;
+        width: 136px;
         height: 86px;
         object-fit: cover;
         object-position: center top;
@@ -489,7 +522,7 @@
             "description": "Academic profile of Jaehyeong Hwang / 황재형, a Korea University graduate researcher and Dongguk University alumnus specializing in haptics, virtual reality, and human-computer interaction.",
             "isPartOf": { "@id": "https://jaehyeonghwang.github.io/#website" },
             "mainEntity": { "@id": "https://jaehyeonghwang.github.io/#person" },
-            "dateModified": "2026-11-29T12:00:00+09:00",
+            "dateModified": "2026-12-18T12:00:00+09:00",
             "inLanguage": "en"
           },
           {
@@ -544,6 +577,21 @@
             "@id": "https://axis.korea.ac.kr/#organization",
             "name": "AXIS Lab, Korea University",
             "url": "https://axis.korea.ac.kr/"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Afford2Hap: Generating Multimodal Haptic Feedback from Object Affordances for VR Interactions",
+            "mainEntityOfPage": "https://jaehyeonghwang.github.io/#publications",
+            "image": "https://jaehyeonghwang.github.io/afford2hap-teaser.png",
+            "datePublished": "2027",
+            "inLanguage": "en",
+            "author": [
+              { "@type": "Person", "name": "Hyeseong Jin" },
+              { "@id": "https://jaehyeonghwang.github.io/#person" },
+              { "@type": "Person", "name": "Chaeyong Park" }
+            ],
+            "publisher": { "@type": "Organization", "name": "ACM" },
+            "about": ["Virtual Reality", "Haptics", "Multimodal Haptic Feedback"]
           },
           {
             "@type": "ScholarlyArticle",
@@ -990,18 +1038,33 @@
           <h2 id="publication-title">Publications</h2>
         </div>
         <div class="publication-list">
-          <article class="publication-item publication-status-item">
-            <span
-              class="publication-badge publication-badge-skeleton"
-              aria-hidden="true"
-            >
-              <span></span>
-              <span></span>
-            </span>
+          <article
+            class="publication-item publication-item-static"
+            title="Afford2Hap: Generating Multimodal Haptic Feedback from Object Affordances for VR Interactions"
+          >
+            <img
+              class="publication-teaser"
+              src="afford2hap-teaser.png"
+              width="700"
+              height="241"
+              loading="lazy"
+              decoding="async"
+              alt="Teaser for Afford2Hap: Generating Multimodal Haptic Feedback from Object Affordances for VR Interactions"
+            />
             <div>
               <p class="venue">ACM CHI 2027</p>
-              <h3>One paper under review · Co-first author</h3>
-              <span class="publication-status">Major Revision</span>
+              <div class="publication-title-row">
+                <h3>
+                  Afford2Hap: Generating Multimodal Haptic Feedback from Object
+                  Affordances for VR Interactions
+                </h3>
+              </div>
+              <p class="authors">
+                Hyeseong Jin<sup>*</sup>, <strong>Jaehyeong Hwang</strong
+                ><sup>*</sup>, Chaeyong Park
+                <span class="equal-contribution">(* Co-first authors)</span>
+              </p>
+              <span class="publication-accepted-chip">Accepted</span>
             </div>
           </article>
           <a
@@ -1087,6 +1150,14 @@
           <h2 id="news-title">News</h2>
         </div>
         <ul class="news-list">
+          <li>
+            <time datetime="2026-12">Dec. 2026</time
+            ><span class="news-type paper">Paper</span
+            ><span
+              ><strong class="news-emphasis">One research paper</strong> was
+              accepted to <strong class="highlight">ACM CHI 2027</strong>.</span
+            >
+          </li>
           <li
             class="award-news-item"
             data-award-url="https://www.ieeeismar.net/2026/awards/#paper-awards-section"
@@ -1374,7 +1445,7 @@
       </section>
       <footer class="site-footer">
         <span>© 2026 Jaehyeong Hwang / 황재형</span
-        ><span>Last updated November 29, 2026</span>
+        ><span>Last updated December 18, 2026</span>
       </footer>
     </main>
     <script src="script.js" defer></script>

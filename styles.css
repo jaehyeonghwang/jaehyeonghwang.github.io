@@ -490,10 +490,10 @@ body {
 }
 .publication-item:has(.publication-teaser) {
   position: relative;
-  grid-template-columns: 150px 1fr;
+  grid-template-columns: 136px 1fr;
 }
 .publication-item:has(.publication-teaser) .publication-teaser {
-  width: 150px;
+  width: 136px;
   height: 86px;
   object-fit: cover;
   object-position: center top;
