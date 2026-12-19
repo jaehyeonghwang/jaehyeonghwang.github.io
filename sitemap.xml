@@ -11,6 +11,10 @@
       <image:caption>Jaehyeong Hwang, a graduate researcher at AXIS Lab, Korea University</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://jaehyeonghwang.github.io/afford2hap-teaser.png</image:loc>
+      <image:title>Afford2Hap: Generating Multimodal Haptic Feedback from Object Affordances for VR Interactions</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://jaehyeonghwang.github.io/posture-teaser.png</image:loc>
       <image:title>Posture-Adaptive Azimuthal Guidance via a Forearm Vibrotactile Interface for VR Navigation</image:title>
     </image:image>
